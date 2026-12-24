@@ -1,5 +1,10 @@
 # assert-no-unexpected-changes
 
+[![CI](https://github.com/yuyuyuyuyu-dev/assert-no-unexpected-changes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuyuyuyuyu-dev/assert-no-unexpected-changes/actions/workflows/ci.yml?query=branch%3Amain)
+[![Release](https://img.shields.io/github/v/release/yuyuyuyuyu-dev/assert-no-unexpected-changes)](https://github.com/yuyuyuyuyu-dev/assert-no-unexpected-changes/releases/latest)
+[![Release date](https://img.shields.io/github/release-date/yuyuyuyuyu-dev/assert-no-unexpected-changes)](https://github.com/yuyuyuyuyu-dev/assert-no-unexpected-changes/releases/latest)
+[![License](https://img.shields.io/github/license/yuyuyuyuyu-dev/assert-no-unexpected-changes)](LICENSE)
+
 This action asserts that your desktop app, CLI tool or anything else makes no unexpected changes.
 
 **Table of Contents**
